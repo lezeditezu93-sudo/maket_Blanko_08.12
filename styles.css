@@ -92,7 +92,7 @@ main {
 
 }
 
-.Landing {
+.Landing, .All_pages {
     color: #FFFFFF;
     font-weight: 400;
     font-style: normal;
@@ -101,14 +101,6 @@ main {
     margin: 0px 20px 0px 0px;
 }
 
-.All_pages {
-    color: #FFFFFF;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 16px;
-    line-height: 24px;
-    margin: 0px 20px 0px 0px;
-}
 
 .Template {
     color: #FFFFFF;
@@ -124,7 +116,6 @@ main {
     width: 632px;
     display: flex;
     flex-direction: column;
-    /* justify-content: center; */
     align-items: center;
     margin: 100px 0px 0px 80px;
 
@@ -275,21 +266,7 @@ footer {
     margin-left: 723px;
 }
 
-.footerInstagramBtm {
-    width: 48px;
-    height: 48px;
-    background-color: rgba(255, 255, 255, 0.1);
-    border: none;
-}
-
-.footerTwitterBtm {
-    width: 48px;
-    height: 48px;
-    background-color: rgba(255, 255, 255, 0.1);
-    border: none;
-}
-
-.footerFacebookBtm {
+.footerInstagramBtm, .footerTwitterBtm, .footerFacebookBtm {
     width: 48px;
     height: 48px;
     background-color: rgba(255, 255, 255, 0.1);
