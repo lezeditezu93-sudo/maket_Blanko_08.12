@@ -204,6 +204,7 @@ footer {
 
 .logo_Get {
     display: flex;
+    justify-content: space-between;
 }
 
 .footerLogoPos {
@@ -217,7 +218,6 @@ footer {
     height: 48px;
     border-radius: 6px;
     border: none;
-    margin-left: 983px;
 
     color: #000000;
     font-weight: 700;
@@ -227,7 +227,6 @@ footer {
 }
 
 .footerLinksLeft {
-    width: 397px;
     height: 48px;
     display: flex;
     align-items: center;
@@ -257,20 +256,28 @@ footer {
     height: 76px;
     align-items: flex-start;
     margin-top: 64px;
+    justify-content: space-between;
 }
 
 .footerLinksRight {
     display: flex;
     width: 160px;
     justify-content: space-between;
-    margin-left: 723px;
 }
 
 .footerInstagramBtm, .footerTwitterBtm, .footerFacebookBtm {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 48px;
     height: 48px;
     background-color: rgba(255, 255, 255, 0.1);
     border: none;
+}
+
+.mediaLink:hover {
+    cursor: pointer;
 }
 
 .footerLine {
@@ -282,8 +289,12 @@ footer {
 
 .footerPoweredDesignedContact {
     display: flex;
-    align-items: center;
+    justify-content: space-between;
     margin-top: 29px;
+}
+
+.footerPoweredDesigned {
+    display: flex;
 }
 
 .footerPowered {
@@ -296,19 +307,19 @@ margin-left: 12px;
 
 }
 
-.footerContact {
-    color: #FFFFFF;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 16px;
-    line-height: 24px;
-    margin-left: 874px;
-}
-
 .footerVeljko {
     color: #FF7143;
     font-weight: 400;
     font-style: normal;
     font-size: 16px;
     line-height: 24px;
+}
+
+.footerContact {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 24px;
+    width: 64px;
 }
