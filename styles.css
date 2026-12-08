@@ -8,6 +8,10 @@
     font-family: "Roboto", sans-serif;
 }
 
+a {
+    text-decoration: none;
+}
+
 header {
     background-color: black;
     display: flex;
@@ -236,7 +240,7 @@ footer {
     height: 48px;
     display: flex;
     align-items: center;
-    margin-top: 70px;
+
 }
 
 .footerShowcase {
@@ -248,13 +252,27 @@ footer {
     
 }
 
-.footerLandingOne, .footerSign_Up, .footerOtherTemplates {
+.footerLandingOne, .footerSign_Up, .footerOtherTemplates{
     color: #FFFFFF;
     font-weight: 400;
     font-style: normal;
     font-size: 16px;
     line-height: 24px;
     margin-left: 16px;
+}
+
+.footerLinks {
+    display: flex;
+    height: 76px;
+    align-items: flex-start;
+    margin-top: 64px;
+}
+
+.footerLinksRight {
+    display: flex;
+    width: 160px;
+    justify-content: space-between;
+    margin-left: 723px;
 }
 
 .footerInstagramBtm {
@@ -264,16 +282,56 @@ footer {
     border: none;
 }
 
-.footerTwitter {
+.footerTwitterBtm {
     width: 48px;
     height: 48px;
     background-color: rgba(255, 255, 255, 0.1);
     border: none;
 }
 
-.footerFacebook {
+.footerFacebookBtm {
     width: 48px;
     height: 48px;
     background-color: rgba(255, 255, 255, 0.1);
     border: none;
+}
+
+.footerLine {
+    width: 1280px;
+    height: 1px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.footerPoweredDesignedContact {
+    display: flex;
+    align-items: center;
+    margin-top: 29px;
+}
+
+.footerPowered {
+    display: flex;
+    align-items: center;
+}
+
+.footerWebflow, .footerDesigned {
+margin-left: 12px;
+
+}
+
+.footerContact {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 24px;
+    margin-left: 874px;
+}
+
+.footerVeljko {
+    color: #FF7143;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 24px;
 }
