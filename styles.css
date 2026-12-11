@@ -31,7 +31,6 @@ main {
     background-color: #FF7143;
     display: flex;
     height: 732px;
-    /* width: 1440px; */
     justify-content: center;
         
 }
@@ -180,8 +179,6 @@ main {
 }
 
 .lineRight {
-    /* width: 417px;
-    height: 860px; */
     position: absolute;
     top: -81px;
     right: 80px;
@@ -276,10 +273,6 @@ footer {
     border: none;
 }
 
-.mediaLink:hover {
-    cursor: pointer;
-}
-
 .footerLine {
     width: 1280px;
     height: 1px;
@@ -322,4 +315,194 @@ margin-left: 12px;
     font-size: 16px;
     line-height: 24px;
     width: 64px;
+}
+
+.speedDesignModularity {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    height: 260px;
+    
+
+}
+
+.sDMContent {
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+}
+
+.sDMBlocks {
+    width: 416px;
+    height: 100px;
+    display: flex;
+
+}
+
+.sDMForImg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    background-color: #FDE7DA;
+}
+
+.sDMTitle {
+    color: #000000;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.sDMDescription {
+    color: #000000;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.sDMText {
+    margin-left: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+ .sDMSpeed {
+    margin-left: 80px;
+}
+
+.sDMDesign, .sDMModularity {
+    margin-left: 16px;
+}
+
+.quote {
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    height: 603px;
+}
+
+.quoteContent {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.quoteBody {
+    width: 610px;
+    height: 403px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 14px;
+
+}
+
+.quoteText {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 48px;
+    text-align: center;
+    margin-top: 39px;
+}
+
+.quoteName {
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 27px;
+    margin-top: 41px;
+}
+
+.quoteJobTitle {
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.quotebtms {
+    display: flex;
+
+}
+
+.squareWhite {
+    width: 16px;
+    height: 16px;
+    background-color: #FFFFFF;
+    border: none;
+    margin-top: 30px;
+}
+
+.squareGray {
+    width: 16px;
+    height: 16px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border: none;
+    margin-left: 6px;
+    margin-top: 30px;
+}
+
+.landingPages {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    height: 1192px;
+}
+
+.landingPagesContent {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.landingPagesBody {
+    height: 992px;
+    width: 1280px;
+}
+
+.landingTitle {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+}
+
+.landings {
+    height: 920px;
+    width: 1280px;
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+.landingBlock {
+    width: 414px;
+    height: 452px;
+    border: 1px solid rgba(0, 0, 0, 0.16);
+    border-radius: 6px;
+}
+
+.landingImg {
+    width: 414px;
+    height: 374px;
+    background-color: black;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+.landingsText {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    margin: 24px 0px 25px 32px;
 }
