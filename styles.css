@@ -1,5 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+:root {
+    --paddingLeftRight: 80px;
+}
 
 * {
     margin: 0;
@@ -38,7 +41,7 @@ header {
 .headerContent {
     display: flex;
     justify-content: space-between;
-    padding: 0px 80px;
+    padding: 0px var(--paddingLeftRight);
     height: 100%;
     align-items: center;
 }
@@ -193,7 +196,7 @@ footer {
 
 .footerContent {
     height: 100%;
-    padding: 64px 80px 27.73px 80px;
+    padding: 64px var(--paddingLeftRight) 27.73px var(--paddingLeftRight);
     color: #FFFFFF;
 
 }
@@ -273,7 +276,7 @@ footer {
 }
 
 .footerLine {
-    width: 1280px;
+    width: 100%;
     height: 1px;
     border: none;
     background-color: rgba(255, 255, 255, 0.16);
@@ -326,7 +329,7 @@ margin-left: 17px;
     background-color: white;
     display: flex;
     justify-content: center;
-    height: 260px;
+    padding: var(--paddingLeftRight);
     
 
 }
@@ -452,7 +455,7 @@ margin-left: 17px;
 
 .landingPagesContent {
     /* height: 100%;                                 // Почему эта высота не нужна? */
-    margin-left: 80px;
+    margin: 0 var(--paddingLeftRight);
 
 }
 
@@ -493,4 +496,93 @@ margin-left: 17px;
     font-size: 20px;
     line-height: 28px;
     margin: 24px 0px 25px 31px;
+}
+
+
+
+
+/* Адаптив под экран меньшего размера */
+
+@media(max-width: 1440px) {
+    .landings {
+        width: 100%;
+    }
+
+}
+
+@media(max-width: 1240px) {
+    .lineRight {
+        display: none;
+    }
+
+    .mainContent {
+        
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        justify-content: center;
+
+    }
+
+    .mainTemp {
+        margin: 0;
+    }
+
+}
+
+@media(max-width: 1040px) {
+
+    :root {
+        --paddingLeftRight: 50px
+    }    
+
+    .landingPages {
+        height: fit-content;
+        padding-bottom: 30px;
+    }
+
+    .landings {
+        height: fit-content;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .landingTitle {
+        margin-top: 30px;
+        text-align: center;
+    }
+}
+
+
+@media(max-width: 940px) {
+
+    .btmEmail {
+        margin-left: 15px;
+    }
+
+    .Template {
+        margin-right: 30px;
+    }
+}
+
+@media(max-width: 840px) {
+    .Landing {
+        margin-right: 15px;
+    }
+
+    .All_pages {
+        margin-right: 15px;
+    }
+
+    .Template {
+        margin-right: 15px;
+    }
+
+    .btmTemplateHeaderRight {
+        width: 150px;
+    }
+}
+
+@media(max-width: 740px) {
+    
 }
