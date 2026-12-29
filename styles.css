@@ -19,7 +19,6 @@ header {
     background-color: black;
     display: flex;
     justify-content: center;
-    height: 81px;
     z-index: 2;
     position: relative;
 }
@@ -41,7 +40,7 @@ header {
 .headerContent {
     display: flex;
     justify-content: space-between;
-    padding: 0px var(--paddingLeftRight);
+    padding: 16px var(--paddingLeftRight);
     height: 100%;
     align-items: center;
 }
@@ -565,24 +564,56 @@ margin-left: 17px;
     }
 }
 
-@media(max-width: 840px) {
-    .Landing {
-        margin-right: 15px;
+@media(max-width: 900px) {
+
+    .headerContent {
+        flex-direction: column;
+        height: fit-content;
+        padding: 0 var(--paddingLeftRight);
+
     }
 
-    .All_pages {
-        margin-right: 15px;
+    .headerLeft {
+        padding-top: 10px;
+
     }
 
-    .Template {
-        margin-right: 15px;
-    }
-
-    .btmTemplateHeaderRight {
-        width: 150px;
+    .headerRight {
+        padding-top: 10px;
+        padding-bottom: 10px;
     }
 }
 
-@media(max-width: 740px) {
+@media(max-width: 640px) {
+
+}
+
+@media(max-width: 700px) {
+    .footerLinks {
+        flex-direction: column;
+        padding: 20px 0;
+        margin: 0;
+        height: fit-content;
+    }
+}
+
+@media(max-width: 600px) {
     
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* до 360  включительно*/
