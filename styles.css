@@ -34,7 +34,7 @@ header {
     display: flex;
     height: 732px;
     justify-content: center;
-        
+
 }
 
 .headerContent {
@@ -92,7 +92,8 @@ header {
 
 }
 
-.Landing, .All_pages {
+.Landing,
+.All_pages {
     color: #FFFFFF;
     font-weight: 400;
     font-style: normal;
@@ -237,10 +238,12 @@ footer {
     font-style: normal;
     font-size: 16px;
     line-height: 24px;
-    
+
 }
 
-.footerLandingOne, .footerSign_Up, .footerOtherTemplates{
+.footerLandingOne,
+.footerSign_Up,
+.footerOtherTemplates {
     color: #FFFFFF;
     font-weight: 400;
     font-style: normal;
@@ -263,7 +266,9 @@ footer {
     justify-content: space-between;
 }
 
-.footerInstagramBtm, .footerTwitterBtm, .footerFacebookBtm {
+.footerInstagramBtm,
+.footerTwitterBtm,
+.footerFacebookBtm {
 
     display: flex;
     justify-content: center;
@@ -294,11 +299,11 @@ footer {
 .footerPowered {
     display: flex;
     margin-top: 1px;
-    
+
 }
 
 .footerWebflow {
-margin-left: 17px;
+    margin-left: 17px;
 
 }
 
@@ -329,7 +334,7 @@ margin-left: 17px;
     display: flex;
     justify-content: center;
     padding: var(--paddingLeftRight);
-    
+
 
 }
 
@@ -510,12 +515,17 @@ margin-left: 17px;
 }
 
 @media(max-width: 1240px) {
+
+    :root {
+        --paddingLeftRight: 50px
+    }
+
     .lineRight {
         display: none;
     }
 
     .mainContent {
-        
+
         width: 100%;
         height: 100%;
         margin: 0;
@@ -533,7 +543,7 @@ margin-left: 17px;
 
     :root {
         --paddingLeftRight: 50px
-    }    
+    }
 
     .landingPages {
         height: fit-content;
@@ -562,6 +572,15 @@ margin-left: 17px;
     .Template {
         margin-right: 30px;
     }
+
+    .sDMContent {
+        flex-direction: column;
+    }
+
+    .sDMBlocks {
+        width: fit-content;
+    }
+
 }
 
 @media(max-width: 900px) {
@@ -584,9 +603,6 @@ margin-left: 17px;
     }
 }
 
-@media(max-width: 640px) {
-
-}
 
 @media(max-width: 700px) {
     .footerLinks {
@@ -598,18 +614,255 @@ margin-left: 17px;
 }
 
 @media(max-width: 600px) {
+
+    .headerContent {
+        padding: 0 25px;
+    }
+
+    .headerLeft {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .headerRight {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .footerContent {
+        padding: 25px;
+    }
+
+    footer {
+        height: fit-content;
+    }
+
+    .mainTemp {
+        font-size: 50px;
+    }
+
+    .underMainTemp {
+        margin: 0;
     
+    }
+
+    .br {
+        display: none;
+    }
+
+    .mainContent {
+        padding: 0 25px;
+    }
+
+    .quoteText {
+        font-size: 30px;
+    }
+
+    .footerContent {
+        padding: 35px;
+    }
+}
+
+@media(max-width: 550px) {                                                                      
+    .headerRight {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .linksPos {
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .Landing, .All_pages, .Template {
+        margin: 0;
+    }
+
+    .btmTemplateHeaderRight {
+        margin-top: 10px;
+    }
+
+    .footerLinksRight {
+        margin-top: 5px;
+    }
+
+    .footerLinks {
+        justify-content: space-between;
+    }
+
+    .speedDesignModularity {
+        padding: 20px;
+    }
+
+}
+
+@media(max-width: 520px) {
+
+    .underMainTemp {
+        padding: 15px;
+    }
+
+    .btmsMain {
+        align-items: center;
+        flex-direction: column;
+
+    }
+
+    .btmTempMainTempRight {
+        margin-left: 0;
+    }
+
+    .landingTitle {
+        font-size: 30px;
+    }
+
+    .landingBlock {
+        width: 366px;
+        height: 402px;
+    }
+
+    .landingImg {
+        width: 364px;
+        height: 324px;
+    }
+
+    .landPicture {
+        width: 364px;
+        height: 324px;
+    }
+
+
+}
+
+@media(max-width: 470px) {
+    .mainTemp {
+        font-size: 30px;
+    }
+
+    .quoteText {
+        font-size: 25px;
+        line-height: 35px;
+    }
+
+    .footerLinksLeft {
+        height: fit-content;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        
+    }
+
+    .footerOtherTemplates, .footerLandingOne, .footerSign_Up {
+        margin: 0
+    }
+
+    .footerLinks {
+        gap: 25px;
+    }
+
+    .footerPoweredDesignedContact {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 20px;
+
+    }
+
+}
+
+@media(max-width: 450px) {
+    .sDMForImg {
+        width: 70px;
+        height: 70px;
+    }
+
+    .sDMBlocks {
+        align-items: center;
+    }
+
+    .landingTitle {
+        font-size: 20px;
+    }
+
 }
 
 
 
+@media(max-width: 430px) {
+    .sDMForImg {
+        width: 70px;
+        height: 70px;
+    }
+
+    .sDMBlocks {
+        align-items: center;
+    }
+
+    .landingTitle {
+        font-size: 20px;
+    }
+
+    .landingBlock {
+        width: 316px;
+        height: 352px;
+    }
+
+    .landingImg {
+        width: 314px;
+        height: 274px;
+    }
+
+    .landPicture {
+        width: 314px;
+        height: 274px;
+    }
+
+    .landingsText {
+
+    }
+
+}
+
+@media(max-width: 430px) {
+
+    .sDMForImg {
+        width: 50px;
+        height: 50px;
+    }
+
+    .sDMSpeedPictures {
+        width: 30px;
+        height: 30px;
+    }
+}
 
 
+@media(min-width: 360px) {
+    .quoteText {
+        font-size: 20px;
+        line-height: 30px;
+    }
 
+    .landingPagesContent {
+        margin: 0 20px;
+    }
 
+    .footerContent {
+        padding: 20px;
+    }
 
+    .footerPoweredDesigned {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
 
+    .footerPoweredDesignedContact {
+        gap: 20px;
+    }
 
+    .footerDesigned {
+        margin: 0;
+    }
+}
 
 
 
